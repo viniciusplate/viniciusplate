@@ -13,7 +13,7 @@ Desenvolvedor interessado em criar soluções para a web e sempre aprendendo coi
 - **Front-end:** HTML, CSS e JavaScript
 - **Back-end:** PHP e PHP Orientado a Objetos
 - **Banco de dados:** MySQL
-- **Servidor e ambiente local:** Apache e XAMPP
+- **Servidor e ambiente local:** Apache, PHP myadmin e XAMPP
 
 ## 📫 Contato
 
