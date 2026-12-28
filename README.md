@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciusplate)
 [![Instagram](https://img.shields.io/badge/Instagram-Siga-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pl.vinicius)
-[![GitHub](https://img.shields.io/badge/GitHub-Acompanhe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viniciusplate)
+[![GitHub](https://img.shields.io/badge/GitHub-Acompanhe-181717?style=for-the-badge&logo=github)](https://github.com/viniciusplate)
 
 </div>
 
@@ -39,7 +39,7 @@
 
 - 💼 LinkedIn: [linkedin.com/in/viniciusplate](https://www.linkedin.com/in/viniciusplate)
 - 📸 Instagram: [@pl.vinicius](https://instagram.com/pl.vinicius)
-- 🐙 GitHub: [github.com/viniciusplate](https://github.com/viniciusplate)
+- ✉️ Email: [viniciusplate5@gmail.com](mailto:viniciusplate5@gmail.com)
 
 <div align="center">
 
