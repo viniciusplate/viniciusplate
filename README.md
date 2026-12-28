@@ -14,23 +14,16 @@
 
 ## 🚀 Tecnologias e ferramentas
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=php" width="48" alt="PHP" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=apache" width="48" alt="Apache" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma" /></td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache" alt="Tecnologias" />
+
+</div>
 
 - **Front-end:** HTML, CSS e JavaScript
 - **Back-end:** PHP e Programação Orientada a Objetos
 - **Banco de dados:** MySQL
 - **Servidores e ambiente local:** Apache e XAMPP
-- **Design e prototipação:** Figma
 - **Ferramentas:** Git e GitHub
 
 ## 🎯 Objetivos
