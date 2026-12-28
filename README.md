@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache,figma" alt="Tecnologias" />
 
 </div>
 
@@ -24,6 +24,7 @@
 - **Back-end:** PHP e Programação Orientada a Objetos
 - **Banco de dados:** MySQL
 - **Servidores e ambiente local:** Apache e XAMPP
+- **Design e prototipação:** Figma
 - **Ferramentas:** Git e GitHub
 
 ## 🎯 Objetivos
