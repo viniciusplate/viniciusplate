@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache,figma" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache,figma&perline=7" alt="Tecnologias" />
 
 </div>
 
