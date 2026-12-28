@@ -16,13 +16,14 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,apache" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,figma,apache" alt="Tecnologias" />
 
 </div>
 
 - **Front-end:** HTML, CSS e JavaScript
 - **Back-end:** PHP e Programação Orientada a Objetos
 - **Banco de dados:** MySQL
+- **Design e prototipação:** Figma
 - **Servidores e ambiente local:** Apache e XAMPP
 - **Ferramentas:** Git e GitHub
 
